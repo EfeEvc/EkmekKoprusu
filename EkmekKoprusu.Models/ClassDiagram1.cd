@@ -1,0 +1,76 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<ClassDiagram MajorVersion="1" MinorVersion="1">
+  <Class Name="EkmekKoprusu.Models.Kullanici">
+    <Position X="2.25" Y="0.5" Width="2.5" />
+    <TypeIdentifier>
+      <HashCode>AIISAAACAAAAQQEAAABACAAAAAgABkAACAAAAAABAQA=</HashCode>
+      <FileName>Kullanici.cs</FileName>
+    </TypeIdentifier>
+  </Class>
+  <Class Name="EkmekKoprusu.Models.Firinci">
+    <Position X="0.5" Y="6.25" Width="2.5" />
+    <TypeIdentifier>
+      <HashCode>AAASAAAAAAAQAAAAAAAACAAAAAgAQAgAAAAAEACAAAA=</HashCode>
+      <FileName>Firinci.cs</FileName>
+    </TypeIdentifier>
+    <Lollipop Position="0.2" />
+  </Class>
+  <Class Name="EkmekKoprusu.Models.Tuketici">
+    <Position X="3.75" Y="6.25" Width="2.5" />
+    <TypeIdentifier>
+      <HashCode>AAAQAAAAAAAQAAAAAAAgDQAAAAAABAAAAAAAAAAAQAA=</HashCode>
+      <FileName>Tuketici.cs</FileName>
+    </TypeIdentifier>
+    <Lollipop Position="0.2" />
+  </Class>
+  <Class Name="EkmekKoprusu.Models.BildirimServisi">
+    <Position X="10.75" Y="8.75" Width="2.5" />
+    <TypeIdentifier>
+      <HashCode>AAACAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA=</HashCode>
+      <FileName>BildirimServisi.cs</FileName>
+    </TypeIdentifier>
+  </Class>
+  <Class Name="EkmekKoprusu.Models.VeriDeposu">
+    <Position X="7.25" Y="0.5" Width="2.5" />
+    <TypeIdentifier>
+      <HashCode>AAAgAAAAAgAAAARAAAAAAAAAAAAAAgAAAAAAAAAAAAg=</HashCode>
+      <FileName>VeriDeposu.cs</FileName>
+    </TypeIdentifier>
+    <ShowAsCollectionAssociation>
+      <Property Name="Ilanlar" />
+      <Property Name="Rezervasyonlar" />
+    </ShowAsCollectionAssociation>
+  </Class>
+  <Class Name="EkmekKoprusu.Models.EkmekIlani">
+    <Position X="7.25" Y="3.25" Width="2.5" />
+    <TypeIdentifier>
+      <HashCode>AAECQAAAIAQAgAiMAABAQAAAAAgAEAgACAAAAAAAAAg=</HashCode>
+      <FileName>EkmekIlani.cs</FileName>
+    </TypeIdentifier>
+    <ShowAsAssociation>
+      <Property Name="IlanTuru" />
+    </ShowAsAssociation>
+  </Class>
+  <Class Name="EkmekKoprusu.Models.Rezervasyon">
+    <Position X="10.75" Y="0.5" Width="2.5" />
+    <TypeIdentifier>
+      <HashCode>AAACIIAQgQABAgCEAABAAAABAAgAEAAACAAAQAAAAAg=</HashCode>
+      <FileName>Rezervasyon.cs</FileName>
+    </TypeIdentifier>
+  </Class>
+  <Interface Name="EkmekKoprusu.Models.IBildirim">
+    <Position X="7.25" Y="8.75" Width="2.5" />
+    <TypeIdentifier>
+      <HashCode>AAAAAAAAAAAQAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA=</HashCode>
+      <FileName>IBildirim.cs</FileName>
+    </TypeIdentifier>
+  </Interface>
+  <Enum Name="EkmekKoprusu.Models.IlanTuru">
+    <Position X="10.75" Y="6.25" Width="1.75" />
+    <TypeIdentifier>
+      <HashCode>AAAAAAAAAAAAAAAAAAAAAIAAQAAAAAAAAAAAAAAAAAA=</HashCode>
+      <FileName>EkmekIlani.cs</FileName>
+    </TypeIdentifier>
+  </Enum>
+  <Font Name="Segoe UI" Size="9" />
+</ClassDiagram>

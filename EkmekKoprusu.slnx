@@ -1,0 +1,7 @@
+<Solution>
+  <Project Path="EkmekKoprusu/EkmekKoprusu.csproj" />
+  <Project Path="EkmekKoprusu.Models/EkmekKoprusu.Models.csproj" />
+  <Project Path="FirinciForm/FirinciForm.csproj" />
+  <Project Path="GirisForm/GirisForm.csproj" />
+  <Project Path="TuketiciForm/TuketiciForm.csproj" />
+</Solution>
